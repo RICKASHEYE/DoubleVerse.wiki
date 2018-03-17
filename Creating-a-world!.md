@@ -6,7 +6,7 @@ Somehow you would need to make a reference to the main class which is situated a
 
 `com.rickasheye.main.Main`
 
-in this class you can do many things such as create a world and create a world with the code
+in this class you can do many things such as create a world and create a world with the code. and later down the track with deleting a world and things this main code will be used but not createworld it will be related to the homepage class names
 
 `world.CreateWorld("worldname", (Player used to create the world), "NORMAL", "-g")`
 
