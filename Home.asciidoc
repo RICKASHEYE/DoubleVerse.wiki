@@ -1,0 +1,7 @@
+Welcome to the DoubleVerse wiki!
+
+This is basically where all the api docs are stored on this page
+
+The api of this plugin is very basic not really much to learn as everything is stored in
+
+`com.rickasheye.commands`
